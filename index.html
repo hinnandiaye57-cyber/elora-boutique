@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLORA - Boutique de mode</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- EN-TÊTE -->
+    <header>
+        <div class="logo">ÉLORA<span>.</span></div>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#collection">Collection</a>
+            <a href="#apropos">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- PAGE D'ACCUEIL -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <p class="subtitle">COLLECTION 2026</p>
+
+            <h1>Le style qui<br>
+                <span>vous ressemble.</span>
+            </h1>
+
+            <p>
+                Découvrez notre sélection de vêtements
+                modernes, élégants et confortables.
+            </p>
+
+            <a href="#collection" class="btn">
+                Découvrir la collection
+            </a>
+        </div>
+
+        <div class="hero-image"></div>
+    </section>
+
+    <!-- COLLECTION DE PRODUITS -->
+    <section class="collection" id="collection">
+
+        <div class="section-title">
+            <p class="subtitle">NOTRE SÉLECTION</p>
+            <h2>Nos produits</h2>
+            <p>Découvrez les pièces incontournables de notre boutique.</p>
+        </div>
+
+        <div class="products">
+
+            <!-- PRODUIT 1 -->
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700"
+                     alt="Veste beige">
+
+                <h3>Veste Élégance</h3>
+                <p>Veste beige pour femme</p>
+                <strong>390 DH</strong>
+            </div>
+
+            <!-- PRODUIT 2 -->
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700"
+                     alt="Robe rose">
+
+                <h3>Robe Sofia</h3>
+                <p>Robe féminine et élégante</p>
+                <strong>320 DH</strong>
+            </div>
+
+            <!-- PRODUIT 3 -->
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=700"
+                     alt="Chemise">
+
+                <h3>Chemise Essentielle</h3>
+                <p>Chemise classique</p>
+                <strong>220 DH</strong>
+            </div>
+
+            <!-- PRODUIT 4 -->
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=700"
+                     alt="Jean">
+
+                <h3>Jean Studio</h3>
+                <p>Jean bleu taille haute</p>
+                <strong>280 DH</strong>
+            </div>
+
+            <!-- PRODUIT 5 -->
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=700"
+                     alt="Ensemble beige">
+
+                <h3>Ensemble Alba</h3>
+                <p>Ensemble deux pièces</p>
+                <strong>450 DH</strong>
+            </div>
+
+            <!-- PRODUIT 6 -->
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=700"
+                     alt="Pantalon noir">
+
+                <h3>Pantalon Tailleur</h3>
+                <p>Pantalon noir élégant</p>
+                <strong>300 DH</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="about" id="apropos">
+
+        <div class="about-image"></div>
+
+        <div class="about-text">
+            <p class="subtitle">À PROPOS DE NOUS</p>
+
+            <h2>La simplicité<br>
+                avec caractère.
+            </h2>
+
+            <p>
+                ÉLORA est une boutique de mode qui propose
+                une sélection de vêtements modernes,
+                confortables et élégants.
+
+                Notre objectif est de vous aider à trouver
+                votre propre style.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- FORMULAIRE DE CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <p class="subtitle">CONTACT</p>
+            <h2>Contactez-nous</h2>
+            <p>Une question ? Envoyez-nous un message.</p>
+        </div>
+
+        <form action="mailto:contact@elora-boutique.com"
+              method="post"
+              enctype="text/plain">
+
+            <label for="nom">Nom complet</label>
+            <input type="text" id="nom" name="Nom"
+                   placeholder="Votre nom" required>
+
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="Email"
+                   placeholder="Votre adresse e-mail" required>
+
+            <label for="message">Votre message</label>
+            <textarea id="message" name="Message"
+                      placeholder="Écrivez votre message..."
+                      required></textarea>
+
+            <button type="submit">Envoyer</button>
+
+        </form>
+
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <div class="logo">ÉLORA<span>.</span></div>
+
+        <p>© 2026 ÉLORA Boutique. Tous droits réservés.</p>
+
+        <p>Rabat - Maroc</p>
+    </footer>
+
+</body>
+</html>
